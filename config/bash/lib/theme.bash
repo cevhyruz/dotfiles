@@ -14,7 +14,7 @@
 # Env:    THEME_NAME=default   THEME_VARIANT=dark|light|auto
 #         THEME_RESET_ON_EXIT=1 to restore the terminal's own colors on exit
 
-: "${THEME_DIR:=${XDG_CONFIG_HOME:-$HOME/.config}/bash/themes}"
+: "${THEME_DIR:=${XDG_CONFIG_HOME:-$HOME/.config}/bash/colorschemes}"
 
 declare -ga THEME_PALETTE=()
 declare -gA THEME_ROLE=() THEME_SGR=() THEME_PS1=() THEME_RL=()
