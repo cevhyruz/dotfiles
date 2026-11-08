@@ -18,8 +18,6 @@ export HISTCONTROL='ignorespace:erasedups';  # No dups and ignore commands that 
 
 export HISTTIMEFORMAT=$'\e[2;36m(%a, %b-%d) %I:%M:%S%P\e[0m  '
 
-export HISTIGNORE='ls*:cd*:pwd:exit:clear:history*:&:[ \t]*'
-
 export HISTSIZE=100000 
 
 export HISTFILESIZE=$HISTSIZE
