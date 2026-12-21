@@ -188,6 +188,5 @@ __theme::main_handle() {
   # Print newline after every command.
   ::post_command "printf '\n'"
 
-
 }
 

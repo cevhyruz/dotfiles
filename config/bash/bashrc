@@ -19,6 +19,9 @@ nav() {
   } | less -j5 $'+G?^╭─\n'
 }
 
+# written by pathmgr, loaded from /home/cevhyruz/.bashrc
+source  ~/.config/pathmgr/path.sh
+
 bind -m vi-command -x '"\C-x": nav'      # Ctrl-X then n
 
 _errlog="${XDG_RUNTIME_DIR:-/tmp}/dotfiles-errors.$$"
@@ -68,10 +71,10 @@ done
 unset _rc
 
 
-__pe::load_conf
+# __pe::load_conf
 __theme::init "${THEME_NAME:-default}"
 
-footer_on
+# footer_on
 
 
 if [[ -s $_errlog ]]; then
@@ -96,3 +99,5 @@ if [[ -s $_errlog ]]; then
 else
   rm -f "$_errlog"
 fi
+
+[[ -r "$HOME/.config/pathmgr/path.sh" ]] && . "$HOME/.config/pathmgr/path.sh"   # pathmgr loader

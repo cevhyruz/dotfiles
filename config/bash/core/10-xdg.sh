@@ -14,7 +14,6 @@
 #   - full-line # comments
 # No export, source, command substitution, or other shell logic.
 
-
 # user-specific data files should be written
 XDG_DATA_HOME="${XDG_DATA_HOME:-$HOME/.local/share}"
 
@@ -27,7 +26,8 @@ XDG_CONFIG_HOME="${XDG_CONFIG_HOME:-$HOME/.config}"
 # stored in $XDG_DATA_HOME
 #
 #  - action history (logs, history, recently used files, ...)
-#  - current state of the application that can be reused on restart (view, layout, open files, undo history, ...)
+#  - current state of the application that can be reused on restart
+#  (view, layout, open files, undo history, ...)
 #
 XDG_STATE_HOME="${XDG_STATE_HOME:-$HOME/.local/state}"
 
@@ -35,19 +35,21 @@ XDG_STATE_HOME="${XDG_STATE_HOME:-$HOME/.local/state}"
 # De facto standard, not part of the formal spec, but universal convention ---
 XDG_BIN_HOME="${XDG_BIN_HOME:-$HOME/.local/bin}"
 
+# Below are usually already set by the distro and is best to left as it is:
+#
 # set of preference ordered base dirs relative to which data files should be
 # searched.
 # export XDG_DATA_DIRS="/usr/local/share/:/usr/share/"
-
+#
 # set of preference ordered base dirs relative to which configuration files
 # should be searched
 # export XDG_CONFIG_DIRS="/etc/xdg"
+#
+# user-specific runtime files and other file objects should be placed
+# export XDG_RUNTIME_DIR=
 
 # user-specifc non-essential (cached) data should be written
 XDG_CACHE_HOME="${XDG_CACHE_HOME:-$HOME/.cache}"
-
-# user-specific runtime files and other file objects should be placed
-# export XDG_RUNTIME_DIR=
 
 # --- for user-specific directories ---
 # see config/user-dirs.dirs

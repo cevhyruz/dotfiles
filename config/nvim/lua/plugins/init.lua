@@ -13,6 +13,15 @@ local plugname = {
 
   { 'antosha417/nvim-lsp-file-operations' },
 
+  { 'stevearc/aerial.nvim',
+    opts = {},
+    -- Optional dependencies
+    dependencies = {
+       "nvim-treesitter/nvim-treesitter",
+       "nvim-tree/nvim-web-devicons"
+    },
+  },
+
   -- {"preservim/tagbar"},
 
   -- { "vimwiki/vimwiki" },
@@ -35,7 +44,8 @@ local plugname = {
   -- utilities
   { "windwp/nvim-autopairs" },
   { "kylechui/nvim-surround" },
-  { "numToStr/Comment.nvim" },
+  -- commenting on neovim is now default since version 0.10
+  -- { "numToStr/Comment.nvim" },
 
   -- Completion
   { "hrsh7th/nvim-cmp" },

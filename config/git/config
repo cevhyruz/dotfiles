@@ -95,6 +95,7 @@
 [pager]
   branch = false
   log    = false
+  diff   = false
 
   # aliases pager
   contrib = false
