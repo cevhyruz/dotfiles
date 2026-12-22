@@ -1,4 +1,5 @@
-<img src="./img/dotfiles-logo.png" alt="dotfiles logo"/>
+<!-- <img src="./docs/img/dotfiles-logo.png" alt="dotfiles logo"/> -->
+<img src="./docs/img/dotfiles-brand-white-bg.png" alt="dotfiles logo"/>
 
 ![Build Status](https://github.com/cevhyruz/dotfiles/actions/workflows/main.yml/badge.svg?branch=master)
 [![codecov](https://codecov.io/gh/cevhyruz/dotfiles/branch/master/graph/badge.svg)](https://codecov.io/gh/cevhyruz/dotfiles)
