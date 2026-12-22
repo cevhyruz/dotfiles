@@ -1,2 +1,9 @@
-# disable warning on unresolved source paths.
-source=/dev/null
+shell=bash
+external-sources=true
+source-path=SCRIPTDIR
+
+enable=quote-safe-variables
+enable=avoid-nullary-conditions
+enable=require-double-brackets
+enable=deprecate-which
+enable=check-unassigned-uppercase

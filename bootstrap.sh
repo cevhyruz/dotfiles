@@ -3,7 +3,6 @@
 #
 # Bootstrap script for my dotfiles.
 
-
 set -euo pipefail
 
 DOTFILES_BRANCH="${DOTFILES_BRANCH:-master}"

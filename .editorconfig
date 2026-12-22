@@ -1,8 +1,19 @@
-# EditorConfig is awesome: http://EditorConfig.org
+root = true
 
 [*]
 indent_style = space
 indent_size = 2
+switch_case_indent = true
+max_line_length = 80
+trim_trailing_whitespace = true
+binary_next_line = true
+
+[*.md]
+trim_trailing_whitespace = false
+max_line_length = 80
+
+[*.bats]
+shell_variant = bats
 
 [git*]
 indent_style = space
